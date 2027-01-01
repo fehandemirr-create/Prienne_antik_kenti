@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Priene Antik Kenti | Söke Fen Lisesi</title>
+<meta name="claude:search" content="Söke'deki Priene antik kentini tanıtan Türkçe okul projesi sitesi. Animasyonlu giriş, yapıların tanıtımı, gerçek fotoğraflar ve gezi videoları içerir.">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1ee;--ink:#14313b;--sea:#0f4252;--sun:#e8a93f;--card:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d2129;--ink:#e6ece8;--card:#14303a;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0d2129;--ink:#e6ece8;--card:#14303a;color-scheme:dark}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:18px/1.65 "Source Sans 3",sans-serif}
+h1,h2,h3{font-family:Marcellus,serif;font-weight:400;line-height:1.15}
+header{position:relative;min-height:88vh;display:flex;align-items:flex-end;overflow:hidden;color:#fff;background:#0f4252}
+header>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:yak 18s ease-out both}
+header:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(8,30,38,.92))}
+svg{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+path{stroke:#e8a93f;stroke-width:1.5;fill:none;stroke-dasharray:1;stroke-dashoffset:1;animation:ciz 2.5s ease forwards,sil 2s 3.5s forwards}
+.t{position:relative;z-index:2;padding:32px 6vw}h1{font-size:clamp(3rem,12vw,7rem);animation:gel 1.2s .6s both}
+nav{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;padding:14px;background:var(--sea)}nav a{color:#fff;text-decoration:none}nav a:hover,nav a:focus{color:var(--sun)}
+section{max-width:900px;margin:auto;padding:56px 22px}h2{font-size:2.2rem;margin-bottom:14px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+button{font:inherit;padding:8px 18px;border:2px solid var(--sea);background:none;color:var(--ink);border-radius:30px;cursor:pointer}
+button[aria-pressed=true]{background:var(--sea);color:#fff}
+figure img,video{width:100%;display:block;border-radius:6px}figcaption{font-size:.9rem;opacity:.75;margin-top:6px}
+#yer{animation:gel .6s both}#yer img{max-height:65vh;object-fit:cover}
+.v{display:flex;flex-wrap:wrap;gap:20px;justify-content:center}.v figure{flex:1 1 260px;max-width:360px}
+footer{background:var(--sea);color:#fff;text-align:center;padding:48px 20px}footer p{margin-top:10px}
+@keyframes yak{from{transform:scale(1.18)}}@keyframes ciz{to{stroke-dashoffset:0}}@keyframes sil{to{opacity:0}}@keyframes gel{from{opacity:0;transform:translateY(24px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}svg{display:none}}
+
+:root{--line:#c9d3ce}
+:root[data-theme=dark]{--line:#2b4a54}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--line:#2b4a54}}
+h1{letter-spacing:.04em;text-shadow:0 8px 40px #0008}
+.t{width:100%;text-align:center;padding-bottom:72px}.t p{max-width:34em;margin:auto;font-size:1.2rem}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:#0f4252e8;backdrop-filter:blur(10px);gap:8px;box-shadow:0 8px 24px #0003}
+nav a{padding:6px 16px;border-radius:30px;transition:.25s}nav a:hover,nav a:focus{background:var(--sun);color:#14313b}
+section{padding-top:72px;scroll-margin-top:60px}
+h2{font-size:clamp(2rem,7vw,3rem);text-align:center;margin-bottom:28px}
+h2:after{content:"";display:block;width:192px;height:24px;margin:14px auto 0;background:var(--sun);
+-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='none' stroke='black' stroke-width='3'%3E%3Cpath d='M0 22H20V4H6V16H13V10M20 22H24'/%3E%3C/svg%3E") repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='none' stroke='black' stroke-width='3'%3E%3Cpath d='M0 22H20V4H6V16H13V10M20 22H24'/%3E%3C/svg%3E") repeat-x}
+figure{background:var(--card);padding:10px;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px -18px #0f425288}
+figure img,video{border-radius:8px}figure figcaption{padding:4px 6px}
+.tabs{justify-content:center}button{transition:.25s;border-color:var(--line)}
+button:hover{transform:translateY(-2px);border-color:var(--sun)}button[aria-pressed=true]{box-shadow:0 8px 18px -6px #0f4252}
+#yer h3{font-size:1.8rem;margin:22px 0 6px;text-align:center}
+.v figure{transition:transform .3s}.v figure:hover{transform:translateY(-6px)}
+footer{background:linear-gradient(#0f4252,#081e26);border-top:5px solid var(--sun)}
+footer p{max-width:340px;margin:14px auto;padding:14px;border:1px solid #fff3;border-radius:12px}
+footer h2{color:#fff}
+@supports(animation-timeline:view()){section figure{animation:gel linear both;animation-timeline:view();animation-range:entry 0% entry 45%}}
+.z{list-style:none;padding:0;border-left:3px solid var(--sun)}.z li{position:relative;padding:0 0 26px 24px}
+.z li:before{content:"";position:absolute;left:-10px;top:6px;width:17px;height:17px;background:var(--sun);border:4px solid var(--bg);border-radius:50%}.z b{display:block;font:1.35rem Marcellus,serif}
+#q{text-align:center}#q button{display:block;width:100%;max-width:420px;margin:10px auto}#q .d{background:#2e7d4f;color:#fff}#q .y{background:#a33b3b;color:#fff}
+#bar{position:fixed;top:0;left:0;height:calc(4px + env(safe-area-inset-top,0px));background:var(--sun);width:0;z-index:9}
+section img{cursor:zoom-in}dialog{border:0;padding:0;background:none;max-width:95vw;max-height:95vh;margin:auto}dialog img{max-width:95vw;max-height:90vh;display:block;cursor:zoom-out}dialog::backdrop{background:#000d}
+
+#giris{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:20px;color:#fff;background:radial-gradient(circle at 50% 30%,#1d6478,#06181f 75%);transition:opacity .8s,transform .8s,visibility .8s}
+#giris.git{opacity:0;transform:scale(1.15);visibility:hidden}#giris h2{margin:0;font-size:clamp(3rem,14vw,6rem);animation:gel 1s 1s both}#giris h2:after{display:none}
+#basla{background:var(--sun);color:#14313b;border:0;padding:14px 38px;font-weight:600;font-size:1.15rem;animation:gel 1s 1.4s both}
+.tp{width:min(260px,60vw)}.tp em{display:block;height:44px;background:#eee6d2;clip-path:polygon(50% 0,100% 100%,0 100%);animation:gel 1s .9s both}
+.tp div{display:flex;justify-content:space-between;height:min(110px,18vh);padding:0 6px}.tp i{width:20px;background:repeating-linear-gradient(90deg,#eee6d2 0 4px,#b9b09a 4px 6px);transform-origin:bottom;animation:yuk .8s both}
+.tp u{display:block;height:14px;background:#eee6d2;border-bottom:5px solid #b9b09a}@keyframes yuk{from{transform:scaleY(0)}}
+.st{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:1100px;margin:28px auto 0;padding:0 16px}
+.st div{background:var(--card);border-radius:14px;padding:18px 10px;text-align:center;border-bottom:4px solid var(--sun);box-shadow:0 12px 28px -18px #0f4252}.st b{display:block;font:2.4rem Marcellus,serif}
+nav{flex-wrap:nowrap;justify-content:safe center;overflow-x:auto;white-space:nowrap}
+section{max-width:1100px}button{min-height:44px}header{min-height:88svh}
+.tabs{display:grid;grid-template-columns:repeat(2,1fr)}.tabs button{border-radius:12px}
+@media(min-width:760px){.st,.tabs{grid-template-columns:repeat(4,1fr)}
+#tarih{display:grid;grid-template-columns:1fr 1.1fr;column-gap:36px;align-items:center}#tarih h2{grid-column:1/-1}#tarih br{display:none}#tarih p{grid-column:1}#tarih figure{grid-column:2;grid-row:2/span 2}
+#yer{display:grid;grid-template-columns:1.3fr 1fr;gap:0 32px;align-items:center}#yer figure{grid-row:span 2}#yer h3{align-self:end}#yer p{align-self:start;text-align:center}}
+@media(max-width:759px){body{font-size:17px}section{padding:52px 16px}}
+@media(max-height:500px){.tp{display:none}}
+
+.cta{display:inline-block;margin:20px 6px 0;padding:12px 26px;border-radius:30px;background:var(--sun);color:#14313b;font-weight:600;text-decoration:none}.cta.b{background:#fff2;color:#fff;border:1px solid #fff8;backdrop-filter:blur(6px)}
+nav a.on{background:#fff2;color:var(--sun)}
+.o{text-align:center}svg.pl{position:static;width:100%;max-width:700px;height:auto;display:block;margin:20px auto;background:var(--card);border-radius:18px;border:1px solid var(--line)}
+.pl path{stroke:var(--line);stroke-dasharray:none;stroke-dashoffset:0;animation:none}.pl g{cursor:pointer}.pl rect{fill:var(--sea);stroke:var(--sun);stroke-width:2;transition:fill .2s}.pl g:hover rect,.pl g:focus rect{fill:#a86f12}.pl text{fill:#fff;text-anchor:middle;font-size:15px}
+.gl{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.gl img{aspect-ratio:3/4;object-fit:cover;transition:transform .35s}.gl figure:hover img{transform:scale(1.03)}.gl figcaption{font-size:.85rem}
+@media(min-width:760px){.gl{grid-template-columns:repeat(4,1fr)}}
+#up{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:48px;height:48px;border-radius:50%;background:var(--sun);color:#14313b;border:0;font-size:1.4rem;z-index:8;opacity:0;visibility:hidden;transition:.3s}#up.ac{opacity:1;visibility:visible}
+@media(prefers-reduced-motion:reduce){svg.pl{display:block}}
+#dil{border:1px solid var(--sun);font-weight:600}#q progress{width:100%;max-width:420px;accent-color:var(--sun)}#q h3{margin:8px 0}html[lang=en] .dc>div:after{content:"Open"!important}
+</style></head><body>
+<div id="giris"><div class="tp" aria-hidden="true"><em></em><div><i style="animation-delay:0.0s"></i><i style="animation-delay:0.15s"></i><i style="animation-delay:0.3s"></i><i style="animation-delay:0.44999999999999996s"></i><i style="animation-delay:0.6s"></i><i style="animation-delay:0.75s"></i></div><u></u></div>
+<span class="ok">Söke Fen Lisesi</span><h2>Priene</h2><p class="al">İyonya’nın ızgara planlı antik kenti</p><button id="basla">Keşfe başla</button></div>
+<header><img src="hero.jpg" alt="Priene'nin temsili canlandırması">
+<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+<path pathLength="1" vector-effect="non-scaling-stroke" d="M0 20H100M0 40H100M0 60H100M0 80H100M15 0V100M32 0V100M49 0V100M66 0V100M83 0V100"/></svg>
+<div class="t"><h1>Priene</h1><p>İyonya’nın planlı kenti, Söke’nin Güllübahçe mahallesinde, Mykale (Samsun) Dağı’nın eteğinde.</p><a class="cta" href="#plan">Şehri keşfet</a><a class="cta b" href="#video">Videoları izle</a></div></header>
+<nav><a href="#" id="dil" role="button" aria-label="Türkçe / English">EN</a><a href="#tarih">Tarih</a><a href="#yapilar">Yapılar</a><a href="#plan">Plan</a><a href="#galeri">Galeri</a><a href="#zaman">Zaman</a><a href="#test">Test</a><a href="#video">Videolar</a><a href="#dijital">Dijital Çalışmalar</a><a href="#etkinlik">Etkinliklerimiz</a><a href="#ekip">Ekip</a><a href="#giris" id="tema" role="button">Gece/Gündüz</a></nav><div class="st"><div><b data-n="4">0</b>Yeni kentin yüzyılı (MÖ)</div><div><b data-n="5000">0</b>kişilik tiyatro (yaklaşık)</div><div><b data-n="640">0</b>kişilik meclis binası</div><div><b data-n="7">0</b>bilgeden biri: Bias</div></div>
+
+<section id="tarih"><h2>Bir kentin hikâyesi</h2>
+<p>Priene, İyon Birliği’nin üyesi olan önemli kentlerden biriydi. Bugün gördüğümüz kent MÖ 4. yüzyılda yamaca kuruldu. Sokaklar, Hippodamos’un adıyla anılan ızgara plana göre birbirini dik keser. Antik Çağ’ın Yedi Bilgesi’nden Bias da Prienelidir.</p>
+<p>Eskiden deniz kente çok daha yakındı. Büyük Menderes’in taşıdığı alüvyonlar zamanla körfezi doldurdu ve kıyı uzaklaştı.</p><br>
+<figure><img src="kent.jpg" alt="Kentin canlandırması"><figcaption>Temsili canlandırma: yapıların ayrıntıları gerçeği birebir yansıtmaz.</figcaption></figure></section>
+
+<section id="plan"><h2>Şehir planı</h2><p class="o">Bir yapıya dokun, bilgisi açılsın. Plan şematiktir, ölçekli değildir.</p><svg class="pl" viewBox="0 0 400 300"><path d="M20 10V290M65 10V290M110 10V290M155 10V290M200 10V290M245 10V290M290 10V290M335 10V290M380 10V290M10 30H390M10 78H390M10 126H390M10 174H390M10 222H390M10 270H390"/><g tabindex="0" role="button" data-i="1"><rect x="150" y="40" width="90" height="40" rx="6"/><text x="195" y="66">Tiyatro</text></g><g tabindex="0" role="button" data-i="3"><rect x="215" y="88" width="90" height="40" rx="6"/><text x="260" y="114">Meclis</text></g><g tabindex="0" role="button" data-i="0"><rect x="75" y="150" width="90" height="40" rx="6"/><text x="120" y="176">Athena</text></g><g tabindex="0" role="button" data-i="2"><rect x="205" y="150" width="90" height="40" rx="6"/><text x="250" y="176">Agora</text></g></svg></section>
+<section id="yapilar"><h2>Kenti gezelim</h2><div class="tabs"></div><div id="yer" aria-live="polite"></div></section>
+
+<section id="galeri"><h2>Galeri</h2><div class="gl"><figure><img src="g1.jpg" alt="Tapınaktan sütun parçaları" loading="lazy"><figcaption>Tapınaktan sütun parçaları</figcaption></figure><figure><img src="g2.jpg" alt="Yamaçtan ova manzarası" loading="lazy"><figcaption>Yamaçtan ova manzarası</figcaption></figure><figure><img src="g3.jpg" alt="Sütunlu alan" loading="lazy"><figcaption>Sütunlu alan</figcaption></figure><figure><img src="g4.jpg" alt="Taş merdivenler" loading="lazy"><figcaption>Taş merdivenler</figcaption></figure></div></section>
+<section id="video"><h2>Priene’den görüntüler</h2><div class="v">
+<figure><video controls playsinline preload="metadata" src="gezi.mp4" poster="tiyatro.jpg"></video><figcaption>Ören yeri gezisi<br>Seslendiren: Söke Fen Lisesi Resim Öğretmeni Mustafa Aygün</figcaption></figure>
+<figure><video controls playsinline preload="metadata" src="siir.mp4" poster="tapinak.jpg"></video><figcaption>Priene şiiri. Şiir: Mustafa Aygün<br>Seslendiren: Söke Fen Lisesi Resim Öğretmeni Mustafa Aygün</figcaption></figure></div></section>
+
+<section id="zaman"><h2>Zaman çizelgesi</h2><ol class="z">
+<li><b>MÖ 4. yüzyıl</b>Kent bugünkü yerinde ızgara planla kuruldu.</li>
+<li><b>MÖ 334</b>Büyük İskender Athena Tapınağı’nı tanrıçaya adadı.</li>
+<li><b>MÖ 129</b>Bölge Roma’nın Asia eyaletine katıldı.</li>
+<li><b>Bizans dönemi</b>Kentte yaşam küçülerek sürdü, sonunda yerleşim terk edildi.</li>
+<li><b>1895–1898</b>Carl Humann ve Theodor Wiegand kazıları yürüttü.</li></ol></section>
+<section id="test"><h2>Kendini dene</h2><div id="q" aria-live="polite"></div></section>
+<section id="dijital"><h2>Dijital Çalışmalar</h2><div class="dc">
+<div><h3>3B Dijital Model</h3><p>Priene’nin tarihî ve mimari dokusunu tanıtmaya yönelik üç boyutlu görselleştirme çalışması.</p></div>
+<div><h3>Türkçe–İngilizce Broşür</h3><p>Antik kentin temel özelliklerini iki dilde tanıtan bilgilendirici broşür.</p></div>
+<div><h3>Tanıtım Videosu</h3><p>Priene’nin kültürel mirasını geniş kitlelere ulaştırmak amacıyla hazırlanan video.</p><p><a href="#video" style="color:inherit">Videoları izle</a></p></div></div>
+<p style="font-size:.85rem;opacity:.75;margin-top:14px">Not: 3B görselleştirme tanıtım ve eğitim amacı taşır; bilimsel ölçekte doğrulanmış arkeolojik rekonstrüksiyon niteliğinde değildir.</p>
+<style>.dc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.dc div{background:var(--card);padding:22px;border-radius:14px;border-left:5px solid var(--sun);box-shadow:0 12px 28px -18px #0f4252}.dc h3{margin-bottom:8px}</style></section>
+<section id="etkinlik"><h2>Okulumuzun Etkinlikleri</h2><h3 class="eh">Priene Gezisi</h3><div class="ef"><figure><img src="e10.jpg" alt="Athena Tapınağı sütunları önünde toplu fotoğraf" loading="lazy"><figcaption>Athena Tapınağı önünde toplu fotoğrafımız</figcaption></figure><figure><img src="e2.jpg" alt="Priene’de buluşan öğrenciler" loading="lazy"><figcaption>Priene ören yerinde buluşmamız</figcaption></figure><figure><img src="e3.jpg" alt="Priene gezimiz" loading="lazy"><figcaption>Priene gezimiz</figcaption></figure><figure><img src="e4.jpg" alt="Priene gezimiz" loading="lazy"><figcaption>Priene gezimiz</figcaption></figure><figure><img src="e5.jpg" alt="Priene gezimiz" loading="lazy"><figcaption>Priene gezimiz</figcaption></figure><figure><img src="e6.jpg" alt="Priene gezimiz" loading="lazy"><figcaption>Priene gezimiz</figcaption></figure></div>
+<h3 class="eh">Antik Kent Gezileri</h3><div class="ef"><figure><img src="e7.jpg" alt="Antik kent gezimiz" loading="lazy"><figcaption>Antik kent gezimiz</figcaption></figure><figure><img src="e8.jpg" alt="Antik kent gezimiz" loading="lazy"><figcaption>Antik kent gezimiz</figcaption></figure></div>
+<h3 class="eh">Tanıtım Çalışmaları</h3><div class="ef"><figure><img src="e9.jpg" alt="Priene tanıtım sunumu" loading="lazy"><figcaption>Priene tanıtım sunumumuz</figcaption></figure><figure><img src="e1.jpg" alt="Antik giysili etkinlik grubu" loading="lazy"><figcaption>Antik giysilerle etkinliğimiz</figcaption></figure></div>
+<h3 class="eh">Sergi</h3><div class="ef"><figure><img src="e11.jpg" alt="Pankartla yürüyen öğrenci ve öğretmenler" loading="lazy"><figcaption>Pankartlı yürüyüşümüz</figcaption></figure></div>
+<style>.eh{font-size:1.7rem;text-align:center;margin:36px 0 0}.ef{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:20px;align-items:start}.ef img{aspect-ratio:4/3;object-fit:cover}</style>
+<style>.et{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.et div{background:var(--card);padding:22px;border-radius:14px;border-top:5px solid var(--sun);box-shadow:0 12px 28px -18px #0f4252}</style></section>
+<footer id="ekip"><h2>Site geliştiricileri</h2>
+<p><strong>Rıfat Akgün</strong><br>Matematik Öğretmeni</p>
+<p><strong>Demirhan Demir</strong><br>9. Sınıf Öğrencisi</p>
+<p>Söke Fen Lisesi<br>Priene Antik Kenti Dijital Kültürel Miras Tanıtım Projesi</p></footer>
+<script>
+const Y=[["Athena Tapınağı","tapinak.jpg","Mimar Pytheos’un İyon düzeninde tasarladığı tapınak, kentin en önemli kutsal yapısıdır. Büyük İskender yapımına destek olmuştur."],
+["Tiyatro","tiyatro.jpg","Yaklaşık 5.000 kişilik tiyatro, Helenistik dönem tiyatrolarının iyi korunmuş örneklerindendir. Ön sıradaki koltuklar önemli kişilere ayrılırdı."],
+["Agora","agora.jpg","Kentin merkezindeki agora alışverişin ve toplumsal yaşamın kalbiydi. Çevresinde sütunlu galeriler (stoalar) bulunurdu."],
+["Bouleuterion","mozaik.jpg","Kent meclisinin toplandığı, basamaklı oturma sıraları olan yapıdır. Yaklaşık 640 kişi alırdı. Görsel, kentin yapılarından temsili sahneler gösterir."]];
+const T=document.querySelector(".tabs"),P=document.getElementById("yer");
+function sec(i){const[a,r,m]=Y[i];P.innerHTML=`<figure><img src="${r}" alt="${a}"></figure><h3>${a}</h3><p>${m}</p>`;[...T.children].forEach((b,j)=>b.setAttribute("aria-pressed",i==j));P.style.animation="none";P.offsetWidth;P.style.animation=""}
+Y.forEach((y,i)=>{const b=document.createElement("button");b.textContent=y[0];b.onclick=()=>sec(i);T.append(b)});sec(0);
+</script><div id="bar"></div><dialog><img alt=""></dialog><script>
+const D=document.querySelector("dialog"),I=D.firstChild;
+document.addEventListener("click",e=>{if(e.target.matches("section img")){I.src=e.target.src;I.alt=e.target.alt;D.showModal()}});D.onclick=()=>D.close();
+addEventListener("scroll",()=>{const h=document.documentElement;document.getElementById("bar").style.width=100*scrollY/(h.scrollHeight-h.clientHeight)+"%"});
+const S=[
+["Priene bugün hangi ilçededir?|Which district is Priene in today?",["Söke","Selçuk","Didim"],"Güllübahçe mahallesindedir.|It is in the Güllübahçe neighbourhood."],
+["Kentin sokak düzeni nasıldır?|How are the streets laid out?",["Izgara planlı|Grid plan","Daire biçiminde|Circular","Rastgele|Random"],"Sokaklar dik kesişir.|The streets cross at right angles."],
+["Prieneli bilge kimdir?|Which sage came from Priene?",["Bias","Thales","Solon"],"Bias, Yedi Bilge’den biridir.|Bias is one of the Seven Sages."],
+["Athena Tapınağı’nın mimarı kimdir?|Who designed the Temple of Athena?",["Pytheos","Mimar Sinan|Sinan","Vitruvius"],"Pytheos, Halikarnas Mozolesi’nde de çalıştı.|Pytheos also worked on the Mausoleum at Halicarnassus."],
+["Tapınak hangi düzendedir?|Which order is the temple?",["İyon|Ionic","Dor|Doric","Korint|Corinthian"],"Kıvrımlı başlıklar İyon düzeninin işaretidir.|Scroll capitals mark the Ionic order."],
+["Kıyıyı uzaklaştıran nehir hangisidir?|Which river pushed the coast away?",["Büyük Menderes|The Büyük Menderes","Gediz","Meriç"],"Alüvyonlar körfezi doldurdu.|Its sediment filled the gulf."],
+["Tapınağı tanrıçaya kim adadı?|Who dedicated the temple?",["Büyük İskender|Alexander the Great","Augustus","Kroisos|Croesus"],"Adak yazıtı bugün British Museum’dadır.|The dedication inscription is now in the British Museum."],
+["Bouleuterion ne işe yarar?|What was the bouleuterion for?",["Meclis toplantısı|Council meetings","Hamam|Bathing","Pazar|Market"],"Kent meclisi burada toplanırdı.|The city council met there."],
+["Priene hangi birliğin üyesiydi?|Which league did Priene belong to?",["İyon Birliği|Ionian League","Likya Birliği|Lycian League","Hansa Birliği|Hanseatic League"],"Panionion kutsal alanı yakındaydı.|The Panionion sanctuary was nearby."]];
+const Q=document.getElementById("q"),M=[...S.keys()];let n=0,p=0,sec_=null,sira,sik;
+const d=x=>{const a=x.split("|");return document.documentElement.lang=="en"?a[1]||a[0]:a[0]},tr=(a,b)=>d(a+"|"+b),kar=a=>a.sort(()=>Math.random()-.5);
+function yeni(){n=p=0;sira=kar([...M]);hazirla()}
+function hazirla(){sec_=null;if(n<S.length)sik=kar([0,1,2]);soru()}
+function el(t,txt,c){const e=document.createElement(t);e.textContent=txt;if(c)e.className=c;Q.append(e);return e}
+function soru(){Q.innerHTML="";const g=el("progress","");g.max=S.length;g.value=n;
+if(n==S.length){el("h3",tr(`${S.length} soruda ${p} doğru`,`${p} of ${S.length} correct`));el("p",p>7?tr("Harika, Priene uzmanısın!","Great, you know Priene!"):tr("Siteyi gezip tekrar dene.","Explore the site and try again."));el("button",tr("Tekrar çöz","Try again")).onclick=yeni;return}
+const[m,c,a]=S[sira[n]];el("p",`${n+1}/${S.length} · ${tr("Doğru","Score")}: ${p}`);el("h3",d(m));
+sik.forEach(i=>{const b=el("button",d(c[i]),sec_===null?"":i==0?"d":i==sec_?"y":"");b.disabled=sec_!==null;b.onclick=()=>{sec_=i;if(i==0)p++;soru()}});
+if(sec_!==null){el("p",d(a));el("button",tr("Devam","Next")).onclick=()=>{n++;hazirla()}}}
+yeni();
+(()=>{const E={"Priene Antik Kenti | Söke Fen Lisesi":"Ancient City of Priene | Söke Science High School"};
+`Söke Fen Lisesi tanıtım projesi=Söke Science High School project;Keşfe başla=Start exploring;İyonya’nın planlı kenti, Söke’nin Güllübahçe mahallesinde, Mykale (Samsun) Dağı’nın eteğinde.=The planned city of Ionia, in Güllübahçe, Söke, at the foot of Mount Mycale.;Şehri keşfet=Explore the city;Videoları izle=Watch the videos;Tarih=History;Yapılar=Buildings;Plan=Map;Galeri=Gallery;Zaman=Timeline;Test=Quiz;Videolar=Videos;Dijital Çalışmalar=Digital works;Etkinliklerimiz=Our events;Ekip=Team;Gece/Gündüz=Night/Day;Yeni kentin yüzyılı (MÖ)=Century of the new city (BC);kişilik tiyatro (yaklaşık)=seat theatre (approx.);kişilik meclis binası=seat council house;bilgeden biri: Bias=sages, one of them Bias;Bir kentin hikâyesi=The story of a city;Priene, İyon Birliği’nin üyesi olan önemli kentlerden biriydi. Bugün gördüğümüz kent MÖ 4. yüzyılda yamaca kuruldu. Sokaklar, Hippodamos’un adıyla anılan ızgara plana göre birbirini dik keser. Antik Çağ’ın Yedi Bilgesi’nden Bias da Prienelidir.=Priene was an important member of the Ionian League. The city we see today was built on the slope in the 4th century BC. Its streets cross at right angles in the grid plan named after Hippodamus. Bias, one of the Seven Sages, was from Priene.;Eskiden deniz kente çok daha yakındı. Büyük Menderes’in taşıdığı alüvyonlar zamanla körfezi doldurdu ve kıyı uzaklaştı.=The sea was once much closer. Sediment from the Büyük Menderes river filled the gulf and pushed the coast away.;Temsili canlandırma: yapıların ayrıntıları gerçeği birebir yansıtmaz.=Illustration: building details are not exact.;Şehir planı=City map;Bir yapıya dokun, bilgisi açılsın. Plan şematiktir, ölçekli değildir.=Tap a building to read about it. The map is schematic, not to scale.;Tiyatro=Theatre;Meclis=Council;Kenti gezelim=Tour the city;Athena Tapınağı=Temple of Athena;Mimar Pytheos’un İyon düzeninde tasarladığı tapınak, kentin en önemli kutsal yapısıdır. Büyük İskender yapımına destek olmuştur.=Designed by Pytheos in the Ionic order, it is the city’s most important sanctuary. Alexander the Great supported its construction.;Yaklaşık 5.000 kişilik tiyatro, Helenistik dönem tiyatrolarının iyi korunmuş örneklerindendir. Ön sıradaki koltuklar önemli kişilere ayrılırdı.=Seating about 5,000, it is a well preserved Hellenistic theatre. Front seats were reserved for important people.;Kentin merkezindeki agora alışverişin ve toplumsal yaşamın kalbiydi. Çevresinde sütunlu galeriler (stoalar) bulunurdu.=The agora was the heart of trade and public life, surrounded by colonnaded stoas.;Kent meclisinin toplandığı, basamaklı oturma sıraları olan yapıdır. Yaklaşık 640 kişi alırdı. Görsel, kentin yapılarından temsili sahneler gösterir.=The council house had stepped seating for about 640. The picture shows illustrative scenes of the city.;Tapınaktan sütun parçaları=Column drums at the temple;Yamaçtan ova manzarası=The plain seen from the slope;Sütunlu alan=Colonnaded area;Taş merdivenler=Stone steps;Priene’den görüntüler=Views of Priene;Ören yeri gezisi=Site tour;Seslendiren: Söke Fen Lisesi Resim Öğretmeni Mustafa Aygün=Voice: Mustafa Aygün, art teacher at Söke Science High School;Priene şiiri. Şiir: Mustafa Aygün=Priene poem, written by Mustafa Aygün;Zaman çizelgesi=Timeline;MÖ 4. yüzyıl=4th century BC;Kent bugünkü yerinde ızgara planla kuruldu.=The city was built here on a grid plan.;MÖ 334=334 BC;Büyük İskender Athena Tapınağı’nı tanrıçaya adadı.=Alexander the Great dedicated the Temple of Athena.;MÖ 129=129 BC;Bölge Roma’nın Asia eyaletine katıldı.=The region joined the Roman province of Asia.;Bizans dönemi=Byzantine era;Kentte yaşam küçülerek sürdü, sonunda yerleşim terk edildi.=Life continued on a smaller scale until the city was abandoned.;Carl Humann ve Theodor Wiegand kazıları yürüttü.=Carl Humann and Theodor Wiegand led the excavations.;Kendini dene=Test yourself;3B Dijital Model=3D digital model;Priene’nin tarihî ve mimari dokusunu tanıtmaya yönelik üç boyutlu görselleştirme çalışması.=A 3D visualisation of Priene’s history and architecture.;Türkçe–İngilizce Broşür=Turkish–English brochure;Antik kentin temel özelliklerini iki dilde tanıtan bilgilendirici broşür.=A brochure presenting the city in two languages.;Tanıtım Videosu=Promotional video;Priene’nin kültürel mirasını geniş kitlelere ulaştırmak amacıyla hazırlanan video.=A video sharing Priene’s heritage with a wider audience.;Not: 3B görselleştirme tanıtım ve eğitim amacı taşır; bilimsel ölçekte doğrulanmış arkeolojik rekonstrüksiyon niteliğinde değildir.=Note: the 3D view is for education; it is not a scientifically verified reconstruction.;Okulumuzun Etkinlikleri=Our school’s events;Priene gezisi=Trip to Priene;Tarih ve açıklama eklenecek.=Date and description to be added.;Tanıtım çalışması=Promotion work;Sunum ve sergi=Presentation and exhibition;Site geliştiricileri=Site developers;Matematik Öğretmeni=Mathematics teacher;9. Sınıf Öğrencisi=9th grade student;Söke Fen Lisesi=Söke Science High School;Priene Antik Kenti Dijital Kültürel Miras Tanıtım Projesi=Digital cultural heritage project on Priene;Kapat=Close;Sunum modu=Presentation mode;Bitir=Finish;Priene 3B (temsili)=Priene in 3D (illustrative);Şehir=City;Yaklaş=Zoom in;Uzaklaş=Zoom out;İnşa et=Build;Dönüş=Rotate;Gündüz/Akşam/Gece=Day/Dusk/Night;Büyüt=Enlarge;Güneşin yönü=Sun direction;Sürükleyerek döndür. Ölçüler ve yerleşim yaklaşık olarak gösterilmiştir.=Drag to rotate. Sizes and layout are approximate.;Athena Tapınağı: İyon düzeninde, kentin en önemli kutsal yapısı.=Temple of Athena: Ionic, the city’s main sanctuary.;Tiyatro: yaklaşık 5.000 kişilik, yamaca yaslanan oturma sıraları.=Theatre: about 5,000 seats against the slope.;Şehir: ızgara planlı sokaklar ve teraslar; arkada Mykale Dağı.=City: grid streets and terraces, with Mount Mycale behind.;Bouleuterion: kent meclisinin toplandığı yer, yaklaşık 640 kişilik.=Bouleuterion: the council house, about 640 seats.;Antik giysilerle etkinliğimiz=Our event in ancient costumes;Priene ören yerinde buluşmamız=Our gathering at the Priene site;Priene gezimiz=Our trip to Priene;Antik kent gezimiz=Our ancient city trip;Priene tanıtım sunumumuz=Our presentation on Priene;Athena Tapınağı önünde toplu fotoğrafımız=Our group photo at the Temple of Athena;Pankartlı yürüyüşümüz=Our walk with a poster;Priene Gezisi=Trip to Priene;Antik Kent Gezileri=Ancient city trips;Tanıtım Çalışmaları=Promotion work;Sergi=Exhibition;Kalite: Yüksek/Hızlı=Quality: High/Fast;İyonya’nın ızgara planlı antik kenti=The grid-planned ancient city of Ionia`.split(/;(?! )/).forEach(x=>{const[a,b]=x.split("=");E[a]=b});
+const H=document.documentElement,T0=document.title,O={subtree:true,childList:true,characterData:true};
+function cevir(){const en=H.lang=="en",w=document.createTreeWalker(document.body,4);let k;while(k=w.nextNode()){const e=k.parentElement;if(e.closest("script,style,#q,#dil"))continue;if(k.nodeValue!==k._s)k._t=k.nodeValue;const t=k._t.trim(),v=en&&E[t]?k._t.replace(t,E[t]):k._t;if(k.nodeValue!==v)k.nodeValue=v;k._s=v}}
+new MutationObserver(cevir).observe(document.body,O);
+document.getElementById("dil").onclick=e=>{e.preventDefault();H.lang=H.lang=="en"?"tr":"en";e.currentTarget.textContent=H.lang=="en"?"TR":"EN";document.title=H.lang=="en"?E[T0]:T0;cevir();soru()}})();
+</script><script>
+const G=document.getElementById("giris"),H=document.documentElement;H.style.overflow="hidden";
+document.getElementById("basla").onclick=()=>{G.classList.add("git");H.style.overflow="";document.querySelectorAll("[data-n]").forEach(x=>O.observe(x))};
+const O=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;O.unobserve(e.target);const t=+e.target.dataset.n,a=performance.now();(function f(z){const k=Math.min(1,Math.max(0,(z-a)/1200));e.target.textContent=Math.round(t*k).toLocaleString("tr-TR");if(k<1)requestAnimationFrame(f)})(a)}));
+
+</script><button id="up" aria-label="Başa dön">↑</button><script>
+document.querySelectorAll(".pl g").forEach(g=>{const f=()=>{sec(+g.dataset.i);document.getElementById("yapilar").scrollIntoView()};g.onclick=f;g.onkeydown=e=>{if(e.key=="Enter")f()}});
+document.getElementById("tema").onclick=e=>{e.preventDefault();const r=document.documentElement,k=r.dataset.theme?r.dataset.theme=="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=k?"light":"dark"};
+const U=document.getElementById("up");U.onclick=()=>scrollTo({top:0,behavior:"smooth"});
+addEventListener("scroll",()=>{U.classList.toggle("ac",scrollY>600);let c="";document.querySelectorAll("section[id]").forEach(x=>{if(x.getBoundingClientRect().top<innerHeight/2)c=x.id});document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on",a.hash=="#"+c))});
+</script><style>.dc>div{cursor:pointer;transition:transform .2s}.dc>div:hover,.dc>div:focus{transform:translateY(-4px)}.dc>div:after{content:"Aç";display:inline-block;margin-top:12px;padding:6px 20px;border-radius:20px;background:var(--sun);color:#14313b;font-weight:600}
+#pen{width:min(720px,94vw);background:var(--card);color:var(--ink);border-radius:16px;padding:18px;overflow:auto}#pen img{max-width:100%;max-height:none;cursor:auto;border-radius:8px}#pen h3{margin:14px 0 6px}
+.sh{height:320px;perspective:900px;overflow:hidden;position:relative}.md{position:absolute;left:50%;top:62%;transform-style:preserve-3d}.md i{position:absolute;transform-style:preserve-3d}</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/CopyShader.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/LuminosityHighPassShader.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/EffectComposer.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/RenderPass.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/ShaderPass.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/UnrealBloomPass.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/objects/Reflector.js"></script>
+<style>.sh{height:min(52vh,420px);background:linear-gradient(#8fc3e0,#e8efe9);border-radius:12px}.sh canvas{display:block;cursor:grab}.mb{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.mb button{padding:4px 14px}#pen.buyuk{width:100vw;max-width:100vw;height:100%;max-height:100%}#pen.buyuk .sh{height:68vh}</style>
+<dialog id="pen"><button id="kap">Kapat</button><div id="ic"></div></dialog>
+<script>
+const N=document.getElementById("pen"),C=document.getElementById("ic");document.getElementById("kap").onclick=()=>N.close();
+function model(){
+C.innerHTML='<h3>Priene 3B (temsili)</h3><div class="mb"><button data-m="0">Athena Tapınağı</button><button data-m="1">Tiyatro</button><button data-m="3">Meclis</button><button data-m="2">Şehir</button></div><p id="bilgi"></p><div class="sh"></div><div class="mb"><button data-a="y">Yaklaş</button><button data-a="u">Uzaklaş</button><button data-a="i">İnşa et</button><button data-a="d">Dönüş</button><button data-a="z">Gündüz/Akşam/Gece</button><button data-a="b">Büyüt</button></div><label>Güneşin yönü <input type="range" max="628" value="80" style="width:100%"></label><p>Sürükleyerek döndür. Ölçüler ve yerleşim yaklaşık olarak gösterilmiştir.</p>';
+N.showModal();const K=C.querySelector(".sh");
+if(!window.THREE){K.textContent="3B kütüphanesi yüklenemedi. İnterneti kontrol edip sayfayı yenile.";return}
+const T=THREE;let R;try{R=new T.WebGLRenderer({antialias:true,alpha:true})}catch(e){K.textContent="Bu cihaz 3B görüntülemeyi desteklemiyor.";return}
+R.setPixelRatio(Math.min(devicePixelRatio,3));R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.setSize(K.clientWidth,K.clientHeight);K.append(R.domElement);
+const S=new T.Scene(),cam=new T.PerspectiveCamera(40,K.clientWidth/K.clientHeight,1,3000),G=new T.Group(),L=new T.DirectionalLight(0xfff1d0,.85);
+L.castShadow=true;L.shadow.mapSize.set(R.capabilities.maxTextureSize>=4096?4096:2048,R.capabilities.maxTextureSize>=4096?4096:2048);Object.assign(L.shadow.camera,{left:-250,right:250,top:250,bottom:-250,far:900});
+S.add(G,L,new T.HemisphereLight(0xcfe8ff,0x6b5b3a,.6));
+const mat=c=>new T.MeshStandardMaterial({color:c,side:T.DoubleSide,roughness:.82,metalness:0,envMapIntensity:.45}),mer=mat(0xeee6d2),tas=mat(0xc2b595),kir=mat(0xb5643f),cim=mat(0x7d8c4f);
+const doku=(derz,tekrar)=>{const c=document.createElement("canvas");c.width=c.height=256;const x=c.getContext("2d");x.fillStyle="#f4f4f4";x.fillRect(0,0,256,256);
+for(let i=0;i<5000;i++){const t=170+Math.random()*85|0;x.fillStyle=`rgba(${t},${t-4},${t-12},.6)`;x.fillRect(Math.random()*256,Math.random()*256,1+Math.random()*3,1+Math.random()*3)}
+if(derz){x.fillStyle="rgba(60,50,35,.35)";for(let y=0,k=0;y<256;y+=32,k++){x.fillRect(0,y,256,2);for(let i=k%2*32;i<256;i+=64)x.fillRect(i,y,2,32)}}
+const t=new T.CanvasTexture(c);t.wrapS=t.wrapT=T.RepeatWrapping;t.repeat.set(tekrar,tekrar);t.anisotropy=R.capabilities.getMaxAnisotropy();return t};
+mer.map=doku(false,1);tas.map=doku(true,1);kir.map=doku(true,.04);cim.map=doku(false,14);S.fog=new T.Fog(0xe8efe9,800,2400);
+const nmap=(t,g)=>{const w=256,d=t.image.getContext("2d").getImageData(0,0,w,w).data,c=document.createElement("canvas");c.width=c.height=w;const x=c.getContext("2d"),o=x.createImageData(w,w),h=(i,j)=>d[(((j+w)%w)*w+(i+w)%w)*4]/255;
+for(let j=0;j<w;j++)for(let i=0;i<w;i++){const a=(h(i-1,j)-h(i+1,j))*g,b=(h(i,j+1)-h(i,j-1))*g,l=Math.hypot(a,b,1),k=(j*w+i)*4;o.data.set([(a/l+1)*127.5,(b/l+1)*127.5,(1/l+1)*127.5,255],k)}x.putImageData(o,0,0);const n=new T.CanvasTexture(c);n.wrapS=n.wrapT=T.RepeatWrapping;n.repeat.copy(t.repeat);return n};
+for(const m of[mer,tas,kir,cim]){m.normalMap=nmap(m.map,m===mer?.8:2.2);m.needsUpdate=true}
+const rmap=(t,alt_,ust_)=>{const c=document.createElement("canvas");c.width=c.height=256;const x=c.getContext("2d");x.drawImage(t.image,0,0);const d=x.getImageData(0,0,256,256);for(let i=0;i<d.data.length;i+=4){const q=Math.min(1,Math.max(0,(d.data[i]-120)/135)),g=255*(ust_-(ust_-alt_)*q);d.data[i]=d.data[i+1]=d.data[i+2]=g}x.putImageData(d,0,0);const m=new T.CanvasTexture(c);m.wrapS=m.wrapT=T.RepeatWrapping;m.repeat.copy(t.repeat);return m};
+for(const[m,a_,b_]of[[mer,.35,.75],[tas,.65,1],[kir,.45,.85],[cim,.85,1]]){m.roughness=1;m.roughnessMap=rmap(m.map,a_,b_);m.needsUpdate=true}
+L.shadow.bias=-.0004;L.shadow.normalBias=.7;L.shadow.radius=4;
+const U={u:{value:new T.Color("#8fc3e0")},a:{value:new T.Color("#e8efe9")},g:{value:new T.Vector3(0,1,0)}};
+const gok=u=>new T.Mesh(new T.SphereGeometry(1400,48,24),new T.ShaderMaterial({side:T.BackSide,depthWrite:false,uniforms:u,vertexShader:"varying vec3 p;void main(){p=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}",fragmentShader:"uniform vec3 u,a,g;varying vec3 p;void main(){vec3 d=normalize(p);vec3 c=mix(a,u,pow(max(d.y,0.),.6));c+=vec3(1.,.85,.6)*(pow(max(dot(d,g),0.),400.)*.8+pow(max(dot(d,g),0.),12.)*.08);gl_FragColor=vec4(c,1.);}"}));
+S.add(gok(U));
+const pm=new T.PMREMGenerator(R);let env,envV=-1;
+const cevre=k=>{const c=document.createElement("canvas");c.width=256;c.height=128;const x=c.getContext("2d"),g=x.createLinearGradient(0,0,0,128);g.addColorStop(0,k[0]);g.addColorStop(.5,k[1]);g.addColorStop(.52,"#77704f");g.addColorStop(1,"#3d3a28");x.fillStyle=g;x.fillRect(0,0,256,128);const t=new T.CanvasTexture(c);env&&env.dispose();env=pm.fromEquirectangular(t);t.dispose();S.environment=env.texture};
+S.fog=new T.FogExp2(0xe8efe9,.00028);
+const su=T.Reflector?new T.Reflector(new T.CircleGeometry(900,96),{textureWidth:1024,textureHeight:1024,color:0x5f8796,clipBias:.003}):new T.Mesh(new T.CircleGeometry(900,96),mat(0x4f86a0));su.rotation.x=-Math.PI/2;su.position.y=-8;S.add(su);
+const cimen=new T.Group();for(let i=1;i<=10;i++){const m=new T.Mesh(new T.CircleGeometry(325,96),new T.ShaderMaterial({uniforms:{h:{value:i/10},i:{value:1}},vertexShader:"varying vec2 p;void main(){p=position.xy;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}",fragmentShader:"uniform float h,i;varying vec2 p;float r(vec2 v){return fract(sin(dot(v,vec2(12.9898,78.233)))*43758.5453);}void main(){vec2 c=floor(p*1.3);if(r(c)<h||length(fract(p*1.3)-.5)>.6*(1.-h*.7))discard;gl_FragColor=vec4(mix(vec3(.2,.28,.1),vec3(.58,.66,.3),h)*(.8+.4*r(c+7.))*i,1.);}"}));m.rotation.x=-Math.PI/2;m.position.y=i*.14;cimen.add(m)}S.add(cimen);
+const isin=new T.Group(),im=new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,side:T.FrontSide,uniforms:{k:{value:.008}},vertexShader:"varying vec2 q;varying vec3 n,v;void main(){q=uv;vec4 m=modelViewMatrix*vec4(position,1.);v=-m.xyz;n=normalMatrix*normal;gl_Position=projectionMatrix*m;}",fragmentShader:"uniform float k;varying vec2 q;varying vec3 n,v;void main(){float e=pow(abs(dot(normalize(n),normalize(v))),2.);gl_FragColor=vec4(1.,.88,.6,k*e*sin(q.y*3.1416));}"});
+for(let i=0;i<7;i++){const m=new T.Mesh(new T.CylinderGeometry(5+i%3*5,18+i%3*9,520,32,1,true),im);m.position.set((i-3)*55,190,((i*3)%7-3)*40);isin.add(m)}S.add(isin);
+let comp,bloom,son,iyi=true;
+if(T.EffectComposer&&T.UnrealBloomPass){comp=new T.EffectComposer(R,R.capabilities.isWebGL2?new T.WebGLMultisampleRenderTarget(K.clientWidth,K.clientHeight):undefined);comp.addPass(new T.RenderPass(S,cam));bloom=new T.UnrealBloomPass(new T.Vector2(K.clientWidth,K.clientHeight),.12,.3,.97);comp.addPass(bloom);
+son=new T.ShaderPass({uniforms:{tDiffuse:{value:null},e:{value:1.0}},vertexShader:"varying vec2 q;void main(){q=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}",fragmentShader:"uniform sampler2D tDiffuse;uniform float e;varying vec2 q;void main(){vec3 c=texture2D(tDiffuse,q).rgb*e;c=clamp((c*(2.51*c+.03))/(c*(2.43*c+.59)+.14),0.,1.);c*=1.-.35*dot(q-.5,q-.5);gl_FragColor=vec4(c,1.);}"});comp.addPass(son)}
+let boy="";
+const fx=()=>{const d=L.position.clone().normalize();U.g.value.copy(d);U.u.value.copy(ust);U.a.value.copy(alt);if(envV!==v){envV=v;cevre(Z[v])}
+isin.children.forEach(m=>m.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),d));im.uniforms.k.value=[.008,.025,.006][v];cimen.children.forEach(m=>m.material.uniforms.i.value=[1,.75,.35][v]);isin.visible=cimen.visible=iyi;
+const b=K.clientWidth+"x"+K.clientHeight;if(comp&&b!==boy){boy=b;comp.setPixelRatio(R.getPixelRatio());comp.setSize(K.clientWidth,K.clientHeight)}
+if(comp&&iyi)comp.render();else R.render(S,cam)};
+let P=[];
+const ekle=(g,m,x,y,z,p=G)=>{const o=new T.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;p.add(o);P.push(o);return o};
+const kutu=(w,h,d,x,y,z,m=mer,p)=>ekle(new T.BoxGeometry(w,h,d),m,x,y,z,p);
+const sil=(a,b,h,x,y,z,p)=>ekle(new T.CylinderGeometry(a,b,h,48),mer,x,y,z,p);
+const Y={};function yiv(h){if(Y[h])return Y[h];const g=new T.CylinderGeometry(1.8,2.2,h,160,12),a=g.attributes.position;
+for(let i=0;i<a.count;i++){const x=a.getX(i),z=a.getZ(i);if(Math.hypot(x,z)<.1)continue;const k=1-.09*Math.abs(Math.sin(Math.atan2(z,x)*10));a.setX(i,x*k);a.setZ(i,z*k)}g.computeVertexNormals();return Y[h]=g}
+function sutun(x,z,h,y,p){kutu(6,1.5,6,x,y+.75,z,tas,p);ekle(yiv(h),mer,x,y+1.5+h/2,z,p);kutu(6,1.6,4.5,x,y+h+2.3,z,mer,p);for(const s of[-2.6,2.6])sil(1.3,1.3,4.8,x+s,y+h+1.6,z,p).rotation.x=Math.PI/2}
+function cati(w,h,d,x,y,z,p){const s=new T.Shape();s.moveTo(-d/2,0);s.lineTo(d/2,0);s.lineTo(0,h);const g=new T.ExtrudeGeometry(s,{depth:w,bevelEnabled:false});g.translate(0,0,-w/2);g.rotateY(Math.PI/2);ekle(g,kir,x,y,z,p)}
+function tapinak(p){for(let i=0;i<3;i++)kutu(190-i*6,3,100-i*6,0,1.5+i*3,0,tas,p);
+for(let i=0;i<11;i++)for(const z of[-38,38])sutun(-80+i*16,z,38,9,p);for(let i=1;i<5;i++)for(const x of[-80,80])sutun(x,-38+i*15.2,38,9,p);
+for(const z of[-20,20])kutu(100,36,4,5,27,z,tas,p);kutu(4,36,44,55,27,0,tas,p);
+for(const z of[-38,38])kutu(168,7,7,0,55,z,mer,p);for(const x of[-80,80])kutu(7,7,70,x,55,0,mer,p);cati(172,20,88,0,58.5,0,p)}
+function tiyatro(p){const n=[new T.Vector2(34,1)];for(let i=0;i<14;i++)n.push(new T.Vector2(34+i*5,4+i*3.5),new T.Vector2(39+i*5,4+i*3.5));n.push(new T.Vector2(106,0),new T.Vector2(34,0),new T.Vector2(34,1));const kes=new T.Shape(n);for(const f of[Math.PI*.4,Math.PI*1.6]){ekle(new T.ShapeGeometry(kes),tas,0,0,0,p).rotation.y=f-Math.PI/2}for(let j=0;j<7;j++){const f=Math.PI*(.4+1.2*j/6);for(let i=0;i<28;i++){const q=36.5+i*2.5,b_=kutu(3.2,1.8,2.6,Math.sin(f)*q,3+i*1.75,Math.cos(f)*q,mer,p);b_.rotation.y=f}}
+ekle(new T.LatheGeometry(n,128,Math.PI*.4,Math.PI*1.2),tas,0,0,0,p);ekle(new T.CylinderGeometry(34,34,3,96),mer,0,1,0,p);
+kutu(74,3,18,0,12,46,mer,p);for(let i=0;i<8;i++)sutun(-33+i*9.4,39,8,0,p);kutu(74,24,10,0,12,58,tas,p)}
+function agora(p){kutu(170,2,120,0,1,0,tas,p);for(let i=0;i<12;i++)sutun(-77+i*14,-52,22,2,p);for(let i=1;i<8;i++)for(const x of[-77,77])sutun(x,-52+i*14,22,2,p);
+cati(168,8,18,0,28,-55,p);for(const x of[-79,79]){const g=new T.Group();g.position.set(x,28,-2);g.rotation.y=Math.PI/2;p.add(g);cati(108,8,18,0,0,0,g)}}
+const grup=(x,y,z,o,f)=>{const g=new T.Group();g.position.set(x,y,z);g.scale.setScalar(o);G.add(g);f(g);return g};
+const yesil=mat(0x2f4f36),zeytin=mat(0x7b8f66),kaya=new T.MeshStandardMaterial({vertexColors:true,flatShading:false,roughness:.95,envMapIntensity:.18});
+const govde=mat(0x6b4f35),ten=mat(0xc99470),sac=mat(0x3a281c),giysi=[0xf1ece0,0xa9482f,0x35627a,0xc9a24a].map(mat),koyu=mat(0x4a3020);
+const boz=(g,k)=>{const a=g.attributes.position;for(let i=0;i<a.count;i++){const x=a.getX(i),y=a.getY(i),z=a.getZ(i),f=1+k*(Math.sin(x*1.7+y*2.3)+Math.sin(z*2.9-y*1.3)+Math.sin((x+z)*4.1))/3;a.setXYZ(i,x*f,y,z*f)}g.computeVertexNormals();return g};
+const V=(x,y)=>new T.Vector2(x,y);
+const selvi=boz(new T.LatheGeometry([V(0,0),V(3,2),V(4.6,9),V(3.6,19),V(1.8,27),V(0,32)],28),.22),yaprak=boz(new T.IcosahedronGeometry(6,3),.28),
+beden=new T.LatheGeometry([V(0,0),V(2.1,0),V(1.6,2.5),V(1.15,4.4),V(1.55,6),V(1.2,6.9),V(.45,7.3),V(0,7.3)],20),kol=new T.CylinderGeometry(.36,.28,3.6,8),bas=new T.SphereGeometry(1,18,14),kafa=new T.SphereGeometry(1.08,18,10,0,Math.PI*2,0,Math.PI*.55);
+const agac=(x,z,i)=>{if(i%3){kutu(1.4,5,1.4,x,2.5,z,govde);ekle(selvi,yesil,x,3,z)}else{for(const e of[-.35,.4])ekle(new T.CylinderGeometry(.7,1.4,11,9),govde,x+e*3,5,z).rotation.z=-e;
+for(const[u,y,w]of[[-4,11,0],[4,12,2],[0,15,-2],[1,11,4]])ekle(yaprak,zeytin,x+u,y,z+w).scale.set(.85,.65,.85)}};
+const insan=(x,z,y=0)=>{const n=Math.abs(x*7+z|0),g=new T.Group();g.position.set(x,y,z);g.rotation.y=n%6;g.scale.setScalar(1.15);G.add(g);
+ekle(beden,giysi[n%4],0,.6,0,g);for(const e of[-1,1]){kutu(.7,.8,1.6,e*.7,.4,.2,koyu,g);ekle(kol,ten,e*1.75,5,0,g).rotation.z=e*.2}
+ekle(bas,ten,0,8.3,0,g);ekle(kafa,sac,0,8.45,-.15,g).rotation.x=-.35};
+function ev(x,z,i){const g=new T.Group();g.position.set(x,0,z);G.add(g);const h=12+i%3*2;
+kutu(28,2,22,0,1,0,tas,g);kutu(26,h,18,0,2+h/2,-1,i%2?mer:tas,g);cati(30,7,23,0,2+h,-1,g);
+for(let u=-14;u<=14;u+=3.5)for(const e of[-1,1]){const c=kutu(.9,.7,13.6,u,h+5.6,-1+e*5.75,kir,g);c.rotation.x=e*.55}
+kutu(31,1.1,1.6,0,h+9.1,-1,kir,g);kutu(4.6,8,.6,0,6,8.2,koyu,g);kutu(6,1,1,0,10.4,8.3,govde,g);
+for(const u of[-8,8]){kutu(3.6,3.6,.6,u,h-2,8.2,koyu,g);kutu(5,.8,1.2,u,h-4.2,8.4,mer,g)}
+for(const u of[-13,13])kutu(1.6,5,6,u,4.5,11,tas,g)}
+function meclis(p){kutu(130,2,120,0,1,0,tas,p);for(let i=0;i<8;i++){const d=28+i*4,h=4+i*4;kutu(d*2,h,4,0,h/2+2,-d+20,i%2?mer:tas,p);for(const x of[-d,d])kutu(4,h,d+10,x,h/2+2,25-d/2,i%2?mer:tas,p)}kutu(8,6,8,0,5,22,mer,p);for(const x of[-62,62])kutu(4,40,116,x,22,0,tas,p);kutu(128,40,4,0,22,-58,tas,p);for(let i=0;i<6;i++)sutun(-55+i*22,56,32,2,p)}
+function manzara(){for(const[x,z,a,h]of[[-150,-330,150,170],[30,-370,180,230],[220,-320,140,150]]){{const g=boz(new T.ConeGeometry(a,h,120,60),.3),P_=g.attributes.position,c=[];for(let j=0;j<P_.count;j++){const t=P_.getY(j)/h+.5+.07*Math.sin(P_.getX(j)*.09)*Math.sin(P_.getZ(j)*.11),k=t<.38?[.22,.3,.15]:t<.82?[.5,.47,.41]:[.68,.65,.6];const v_=.85+.3*Math.abs(Math.sin(j*12.9898)%1);c.push(k[0]*v_,k[1]*v_,k[2]*v_)}g.setAttribute("color",new T.Float32BufferAttribute(c,3));ekle(g,kaya,x,h/2-5,z)}}
+for(let i=0;i<70;i++){const a=i*2.4,d=200+(i*37)%90;const x=Math.cos(a)*d,z=Math.sin(a)*d*.8;if(Math.abs(x)<220&&z>-190&&z<195&&d<225)continue;agac(x,z,i)}}
+let aci=.7,egim=.5,uz=330,oto=true,t0=0,id;
+function kur(m){G.clear();P=[];ekle(new T.CylinderGeometry(330,330,6,48),cim,0,-3,0);manzara();
+for(let i=0;i<6;i++)insan(-60+i*23,m==3?75:65+(i%2)*14);
+if(m==0){tapinak(G);uz=330}else if(m==3){meclis(G);uz=300}else if(m==1){tiyatro(G);uz=360}else{uz=560;
+for(let x=-200;x<=200;x+=45)for(let z=-20;z<=180;z+=38){if(x>-90&&x<90&&z<110)continue;ev(x,z,Math.abs(x+z))}
+grup(0,0,40,.85,agora);for(let i=0;i<22;i++)insan((i*47)%120-60,15+(i*29)%70,1.7);kutu(170,30,100,-110,15,-130,tas);grup(-110,30,-130,.65,tapinak);grup(100,0,-120,.8,tiyatro).rotation.y=-.2}
+P.forEach(o=>o.userData.y=o.position.y);
+C.querySelector("#bilgi").textContent=["Athena Tapınağı: İyon düzeninde, kentin en önemli kutsal yapısı.","Tiyatro: yaklaşık 5.000 kişilik, yamaca yaslanan oturma sıraları.","Şehir: ızgara planlı sokaklar ve teraslar; arkada Mykale Dağı.","Bouleuterion: kent meclisinin toplandığı yer, yaklaşık 640 kişilik."][m]}
+const E0=R.domElement;E0.style.transition="opacity .35s";let sira;
+C.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{E0.style.opacity=0;clearTimeout(sira);sira=setTimeout(()=>{kur(+b.dataset.m);cur=uz*1.5;t0=performance.now();E0.style.opacity=1},350);C.querySelectorAll("[data-m]").forEach(x=>x.setAttribute("aria-pressed",x==b))});
+const A={y:()=>uz=Math.max(150,uz*.8),u:()=>uz=Math.min(900,uz*1.25),i:()=>t0=performance.now(),d:()=>oto=!oto,k:()=>{iyi=!iyi;R.setPixelRatio(iyi?Math.min(devicePixelRatio,3):1);R.setSize(K.clientWidth,K.clientHeight);boy="";su.visible=iyi},b:()=>{N.classList.toggle("buyuk");R.setSize(K.clientWidth,K.clientHeight);cam.aspect=K.clientWidth/K.clientHeight;cam.updateProjectionMatrix()},
+z:()=>v=(v+1)%3};let v=0,cur=600;const Z=[["#8fc3e0","#e8efe9",0xfff1d0,.85,.6],["#5b4a78","#f4a259",0xff9a4d,.9,.4],["#050d1f","#1d2f52",0x8fa8ff,.35,.25]],ust=new T.Color(Z[0][0]),alt=new T.Color(Z[0][1]),hedef=new T.Color();N.classList.remove("buyuk");
+C.querySelectorAll("[data-a]").forEach(b=>b.onclick=A[b.dataset.a]);
+const E=R.domElement,I=C.querySelector("input");E.style.touchAction="none";let q=null;
+const F=new Map();let ara=0;
+E.onpointerdown=e=>{q=e;oto=false;F.set(e.pointerId,e);E.setPointerCapture(e.pointerId)};E.onpointerup=E.onpointercancel=e=>{F.delete(e.pointerId);ara=0;q=null};
+E.onpointermove=e=>{if(F.has(e.pointerId))F.set(e.pointerId,e);if(F.size==2){const[a,b]=[...F.values()],d=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY);if(ara)uz=Math.min(900,Math.max(150,uz*ara/d));ara=d;return}if(!q)return;aci-=(e.clientX-q.clientX)*.01;egim=Math.min(1.4,Math.max(.1,egim+(e.clientY-q.clientY)*.008));q=e};
+E.addEventListener("wheel",e=>{e.preventDefault();e.deltaY<0?A.y():A.u()},{passive:false});
+C.querySelector("[data-m]").click();
+(function ciz(z){if(!N.open||!E.isConnected){R.dispose();R.forceContextLoss();return}
+if(oto)aci+=.003;const g2=Z[v];ust.lerp(hedef.set(g2[0]),.04);alt.lerp(hedef.set(g2[1]),.04);K.style.background=`linear-gradient(#${ust.getHexString()},#${alt.getHexString()})`;S.fog.color.copy(alt);L.color.lerp(hedef.set(g2[2]),.04);L.intensity+=(g2[3]*.85-L.intensity)*.04;S.children[2].intensity+=(g2[4]*.35-S.children[2].intensity)*.04;cur+=(uz-cur)*.07;const w=cur*Math.max(1,1.2/cam.aspect);cam.position.set(Math.sin(aci)*Math.cos(egim)*w,Math.sin(egim)*w,Math.cos(aci)*Math.cos(egim)*w);cam.lookAt(0,20,0);
+const g=I.value/100;L.position.set(Math.cos(g)*300,260,Math.sin(g)*300);
+if(t0){const k=(z-t0)/3500;P.forEach((o,i)=>{const f=Math.min(1,Math.max(0,k*1.6-i/P.length*.8)*2);o.visible=f>0;o.position.y=o.userData.y+(1-f)*80});if(k>1.3)t0=0}
+fx();requestAnimationFrame(ciz)})(0)}
+function brosur(){C.innerHTML='<h3>Priene Antik Kenti</h3><img src="tapinak.jpg" alt="Athena Tapınağı"><p>Söke’nin Güllübahçe mahallesindeki Priene, ızgara planıyla tanınan bir İyon kentidir. Athena Tapınağı, tiyatro, agora ve meclis binası başlıca yapılarıdır.</p><h3 lang="en">The Ancient City of Priene</h3><p lang="en">Priene, in Güllübahçe, Söke, is an Ionian city known for its grid plan. Its main buildings include the Temple of Athena, the theatre, the agora and the council house.</p><img src="tiyatro.jpg" alt="Tiyatro"><p><b>Söke Fen Lisesi</b></p>';N.showModal()}
+const git=[model,brosur,()=>document.getElementById("video").scrollIntoView()];
+document.querySelectorAll(".dc>div").forEach((d,i)=>{d.tabIndex=0;d.setAttribute("role","button");d.onclick=git[i];d.onkeydown=e=>{if(e.key=="Enter"){e.preventDefault();git[i]()}}});
+</script><style>#sn{position:fixed;left:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:9;display:flex;gap:6px;align-items:center}#sn button{background:var(--sea);color:#fff;border-color:var(--sun);box-shadow:0 8px 20px #0005}#sn:not(.ac) .k{display:none}#sy{background:var(--sea);color:#fff;border-radius:20px;padding:4px 12px}</style>
+<div id="sn"><button id="sb">Sunum modu</button><button class="k" id="so" aria-label="Önceki bölüm">‹</button><span class="k" id="sy"></span><button class="k" id="si" aria-label="Sonraki bölüm">›</button></div>
+<script>
+(()=>{const B=document.getElementById("sn"),b=document.getElementById("sb"),L=[document.querySelector("header"),...document.querySelectorAll("section[id],footer")];let i=0;
+const git=n=>{i=Math.max(0,Math.min(L.length-1,n));L[i].scrollIntoView({behavior:"smooth"});document.getElementById("sy").textContent=(i+1)+"/"+L.length};
+b.onclick=()=>{const a=B.classList.toggle("ac");b.textContent=a?"Bitir":"Sunum modu";const d=document.documentElement;if(a){d.requestFullscreen?.().catch(()=>{});git(0)}else if(document.fullscreenElement)document.exitFullscreen()};
+document.getElementById("so").onclick=()=>git(i-1);document.getElementById("si").onclick=()=>git(i+1);
+addEventListener("keydown",e=>{if(!B.classList.contains("ac")||document.querySelector("dialog[open]"))return;const k={ArrowRight:1,PageDown:1,ArrowLeft:-1,PageUp:-1}[e.key];if(k){e.preventDefault();git(i+k)}})})();
+</script><style>
+#giris{background:linear-gradient(rgba(5,20,28,.72),rgba(5,20,28,.55) 45%,rgba(5,20,28,.94)),url(tapinak.jpg) center/cover,#06181f;gap:12px;overflow:hidden}
+#giris:before{content:"";position:absolute;inset:14px;border:2px solid var(--sun);border-radius:18px;box-shadow:0 0 0 6px transparent,inset 0 0 0 5px rgba(232,169,63,.25);pointer-events:none;animation:gel 1.2s both}
+#giris .ok{letter-spacing:.06em;color:var(--sun);font-size:1.15rem;animation:gel .8s .8s both}
+#giris h2{font-size:clamp(3.6rem,19vw,8rem);line-height:1;text-shadow:0 10px 40px #000a}
+#giris .al{font-size:1.15rem;max-width:20em;animation:gel .8s 1.2s both}
+#giris .tp i{position:relative}#giris .tp i:before{content:"";position:absolute;top:-2px;left:-6px;right:-6px;height:10px;border-radius:8px;background:#eee6d2;box-shadow:0 2px 0 #b9b09a}
+#giris .tp{filter:drop-shadow(0 14px 24px #000a)}
+#basla{margin-top:10px;box-shadow:0 0 0 0 rgba(232,169,63,.7);animation:gel .8s 1.5s both,nabiz 2.2s 2.4s infinite}
+@keyframes nabiz{70%{box-shadow:0 0 0 18px rgba(232,169,63,0)}100%{box-shadow:0 0 0 0 rgba(232,169,63,0)}}
+</style><style>#giris canvas.bg{position:absolute;inset:0;width:100%;height:100%;z-index:0}#giris>:not(canvas){position:relative;z-index:1;text-shadow:0 2px 12px #000c}#giris.d3{justify-content:flex-start;padding-top:8vh;background:#06181f}#giris.d3 .tp{display:none}#giris.d3 #basla{margin-top:auto;margin-bottom:6vh;text-shadow:none}</style>
+<script>
+(()=>{const T=window.THREE,G=document.getElementById("giris");if(!T||!G)return;let R;try{R=new T.WebGLRenderer({antialias:true})}catch(e){return}
+const W=()=>G.clientWidth,H=()=>G.clientHeight;R.setPixelRatio(Math.min(devicePixelRatio,2));R.setSize(W(),H(),false);R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.domElement.className="bg";G.prepend(R.domElement);G.classList.add("d3");
+const S=new T.Scene(),cam=new T.PerspectiveCamera(48,W()/H(),1,3000);S.fog=new T.FogExp2(0x8a6a78,.0017);
+const cv=(w,h,f)=>{const c=document.createElement("canvas");c.width=w;c.height=h;f(c.getContext("2d"));return new T.CanvasTexture(c)};
+const gok=cv(512,512,x=>{const g=x.createLinearGradient(0,0,0,512);[[0,"#07152b"],[.3,"#2c3d6b"],[.45,"#c9776a"],[.52,"#ffc37a"],[.56,"#5a4a42"],[1,"#1b1a18"]].forEach(a=>g.addColorStop(...a));x.fillStyle=g;x.fillRect(0,0,512,512)});
+gok.mapping=T.EquirectangularReflectionMapping;S.background=new T.Color(0x07152b);
+S.add(new T.Mesh(new T.SphereGeometry(1200,48,32),new T.MeshBasicMaterial({map:gok,side:T.BackSide,fog:false})));
+const pm=new T.PMREMGenerator(R),env=pm.fromEquirectangular(gok);S.environment=env.texture;
+const n=256,H_=[];const tas=cv(n,n,x=>{x.fillStyle="#e9e0cb";x.fillRect(0,0,n,n);for(let i=0;i<7000;i++){const t=150+Math.random()*100|0;x.fillStyle=`rgba(${t},${t-10},${t-30},.5)`;x.fillRect(Math.random()*n,Math.random()*n,2,2)}});
+const nor=cv(n,n,x=>{const o=x.createImageData(n,n);for(let i=0;i<o.data.length;i+=4)o.data.set([128+(Math.random()-.5)*60,128+(Math.random()-.5)*60,245,255],i);x.putImageData(o,0,0)});
+const M=new T.MeshStandardMaterial({map:tas,normalMap:nor,roughness:.6,envMapIntensity:.6}),kir=new T.MeshStandardMaterial({color:0xa9532f,normalMap:nor,roughness:.7});
+const ek=(g,m,x,y,z)=>{const o=new T.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;S.add(o);return o},kutu=(w,h,d,x,y,z,m=M)=>ek(new T.BoxGeometry(w,h,d),m,x,y,z);
+for(let i=0;i<3;i++)kutu(92-i*5,2.4,56-i*5,0,1.2+i*2.4,0);
+const yiv=new T.CylinderGeometry(1.9,2.3,28,120,8),a=yiv.attributes.position;for(let i=0;i<a.count;i++){const x=a.getX(i),z=a.getZ(i);if(Math.hypot(x,z)<.1)continue;const k=1-.1*Math.abs(Math.sin(Math.atan2(z,x)*10));a.setXYZ(i,x*k,a.getY(i),z*k)}yiv.computeVertexNormals();
+const sutun=(x,z)=>{kutu(6,1.4,6,x,7.9,z);ek(yiv,M,x,22.6,z);kutu(7,1.6,5,x,37.4,z);for(const e of[-3,3])ek(new T.CylinderGeometry(1.4,1.4,5.4,32),M,x+e,36.4,z).rotation.x=Math.PI/2};
+for(let i=0;i<6;i++)for(const z of[-19,19])sutun(-34+i*13.6,z);for(let i=1;i<3;i++)for(const x of[-34,34])sutun(x,-19+i*12.7);
+kutu(78,4,46,0,40.2,0);const s=new T.Shape();s.moveTo(-24,0);s.lineTo(24,0);s.lineTo(0,11);const cg=new T.ExtrudeGeometry(s,{depth:78,bevelEnabled:false});cg.translate(0,0,-39);cg.rotateY(Math.PI/2);ek(cg,kir,0,42.2,0);
+ek(new T.CylinderGeometry(78,84,5,128),new T.MeshStandardMaterial({color:0x4d5a2c,roughness:1}),0,-2.5,0);
+for(let i=1;i<=12;i++){const m=new T.Mesh(new T.CircleGeometry(77,96),new T.ShaderMaterial({uniforms:{h:{value:i/12}},vertexShader:"varying vec2 p;void main(){p=position.xy;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}",fragmentShader:"uniform float h;varying vec2 p;float r(vec2 v){return fract(sin(dot(v,vec2(12.9898,78.233)))*43758.5453);}void main(){vec2 c=floor(p*2.2);if(r(c)<h||length(fract(p*2.2)-.5)>.6*(1.-h*.7)||(abs(p.x)<47.&&abs(p.y)<29.))discard;gl_FragColor=vec4(mix(vec3(.12,.17,.06),vec3(.55,.52,.24),h),1.);}"}));m.rotation.x=-Math.PI/2;m.position.y=i*.2;S.add(m)}
+if(T.Reflector){const su=new T.Reflector(new T.CircleGeometry(900,96),{textureWidth:1024,textureHeight:1024,color:0x6d7480});su.rotation.x=-Math.PI/2;su.position.y=-4;S.add(su)}
+const L=new T.DirectionalLight(0xffb873,1.3);L.position.set(-120,75,90);L.castShadow=true;L.shadow.mapSize.set(2048,2048);Object.assign(L.shadow.camera,{left:-90,right:90,top:90,bottom:-90,far:400});L.shadow.bias=-.0004;L.shadow.normalBias=.5;S.add(L,new T.HemisphereLight(0x8fa8e0,0x4a3820,.35));
+const im=new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,vertexShader:"varying vec2 q;varying vec3 n,v;void main(){q=uv;vec4 m=modelViewMatrix*vec4(position,1.);v=-m.xyz;n=normalMatrix*normal;gl_Position=projectionMatrix*m;}",fragmentShader:"varying vec2 q;varying vec3 n,v;void main(){float e=pow(abs(dot(normalize(n),normalize(v))),2.5);gl_FragColor=vec4(1.,.72,.4,.07*e*sin(q.y*3.1416));}"});
+const d=L.position.clone().normalize();for(let i=0;i<5;i++){const m=new T.Mesh(new T.CylinderGeometry(2+i%3,7+i%3*3,220,32,1,true),im);m.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),d);m.position.copy(d).multiplyScalar(70).add(new T.Vector3(i*14-28,15,i*7-14));S.add(m)}
+let comp;if(T.EffectComposer&&T.UnrealBloomPass){comp=new T.EffectComposer(R,R.capabilities.isWebGL2?new T.WebGLMultisampleRenderTarget(W(),H()):undefined);comp.addPass(new T.RenderPass(S,cam));comp.addPass(new T.UnrealBloomPass(new T.Vector2(W(),H()),.22,.35,.9));
+comp.addPass(new T.ShaderPass({uniforms:{tDiffuse:{value:null}},vertexShader:"varying vec2 q;void main(){q=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}",fragmentShader:"uniform sampler2D tDiffuse;varying vec2 q;void main(){vec3 c=texture2D(tDiffuse,q).rgb*1.05;c=clamp((c*(2.51*c+.03))/(c*(2.43*c+.59)+.14),0.,1.);c*=1.-.5*dot(q-.5,q-.5);gl_FragColor=vec4(c,1.);}"}))}
+const sel=new T.LatheGeometry([[0,0],[2.4,2],[3.6,8],[2.8,16],[1.2,23],[0,27]].map(p=>new T.Vector2(...p)),24),selm=new T.MeshStandardMaterial({color:0x243d24,roughness:1,envMapIntensity:.3});
+for(let i=0;i<22;i++){const q=i*.93+(i%3)*.2,u=64+(i*7)%10,x=Math.cos(q)*u,z=Math.sin(q)*u;if(z>30&&Math.abs(x)<40)continue;ek(sel,selm,x,0,z).scale.setScalar(.6+(i%4)*.15)}
+const alev=[],am=new T.MeshBasicMaterial({color:0xffb347,fog:false});
+for(const x of[-30,30]){ek(new T.CylinderGeometry(.8,1.4,9,16),kir,x,4.5,38);ek(new T.CylinderGeometry(2.6,1.2,2,24),kir,x,10,38);const f=ek(new T.ConeGeometry(1.7,5,20),am,x,13.5,38);f.castShadow=false;const l=new T.PointLight(0xff8a2a,.6,40,2);l.position.set(x,15,38);S.add(l);alev.push([f,l])}
+const toz=new T.BufferGeometry(),P_=[];for(let i=0;i<420;i++)P_.push((Math.random()-.5)*160,Math.random()*75,(Math.random()-.5)*160);toz.setAttribute("position",new T.Float32BufferAttribute(P_,3));
+const zer=new T.Points(toz,new T.PointsMaterial({color:0xffd27a,size:.9,transparent:true,opacity:.85,blending:T.AdditiveBlending,depthWrite:false}));S.add(zer);
+const kus=[];for(let i=0;i<7;i++){const g=new T.Group();for(const e of[-1,1]){const kg=new T.BufferGeometry();kg.setAttribute("position",new T.Float32BufferAttribute([0,0,-1,e*5,0,0,0,0,1],3));g.add(new T.Mesh(kg,new T.MeshBasicMaterial({color:0x1a1420,side:T.DoubleSide})))}S.add(g);kus.push(g)}
+let px=0,bas0=0,cik=0;G.addEventListener("pointermove",e=>px=e.clientX/W()-.5);
+let w=0,h=0;const sakin=matchMedia("(prefers-reduced-motion:reduce)").matches;
+(function ciz(t){if(G.classList.contains("git")){if(!cik)cik=t;if(t-cik>900){R.dispose();R.forceContextLoss();R.domElement.remove();return}}
+if(t&&!bas0)bas0=t;const gir=sakin?1:Math.min(1,(t-bas0||0)/3500),yum=1-Math.pow(1-gir,3),dal=cik?Math.min(1,(t-cik)/900):0;
+alev.forEach(([f,l],i)=>{const k=1+.18*Math.sin(t/90+i*2)+.1*Math.sin(t/47);f.scale.set(1,k,1);l.intensity=.55*k});
+zer.rotation.y=t/30000;zer.position.y=Math.sin(t/2500)*3;
+kus.forEach((g,i)=>{const q=t/7000+i*.13;g.position.set(Math.cos(q)*(95+i*4),72+i%3*5,Math.sin(q)*(95+i*4));g.rotation.y=-q;g.children.forEach((m,j)=>m.rotation.z=(j?1:-1)*Math.sin(t/160+i)*.5)});
+if(w!==W()||h!==H()){w=W();h=H();R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();comp&&comp.setSize(w,h)}
+const q=(.6+(sakin?0:Math.sin((t||0)/6000)*.35)+px*.5+(1-yum)*1.6)*(1-dal),r=130*Math.max(1,.9/cam.aspect)*(1+(1-yum)*.9)*(1-dal*.8);cam.position.set(Math.sin(q)*r,r*.27*(1-dal)+18*dal+(1-yum)*40,Math.cos(q)*r);cam.lookAt(0,28-dal*10,0);
+comp?comp.render():R.render(S,cam);requestAnimationFrame(ciz)})(0)})();
+</script>
+</body></html>
